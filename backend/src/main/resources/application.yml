@@ -1,0 +1,22 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: workflow-api
+
+app:
+  firebase:
+    credentials-path: ${FIREBASE_CREDENTIALS_PATH:classpath:firebase-service-account.json}
+    project-id: ${FIREBASE_PROJECT_ID:your-project-id}
+  cors:
+    allowed-origins:
+      - http://localhost:5173
+      - http://localhost:3000
+  security:
+    token-expiry-hours: 1
+
+logging:
+  level:
+    com.workflow: DEBUG
+    org.springframework.security: INFO

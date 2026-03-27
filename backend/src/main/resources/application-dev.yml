@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: workflow-api-dev
+
+app:
+  firebase:
+    credentials-path: ${FIREBASE_CREDENTIALS_PATH:classpath:firebase-service-account.json}
+    project-id: ${FIREBASE_PROJECT_ID:your-dev-project-id}
+  cors:
+    allowed-origins:
+      - http://localhost:5173
+      - http://localhost:3000
+      - http://localhost:8080
+
+logging:
+  level:
+    com.workflow: DEBUG
+    org.springframework.security: DEBUG
+    com.google.firebase: DEBUG

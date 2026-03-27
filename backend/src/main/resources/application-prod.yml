@@ -1,0 +1,22 @@
+server:
+  port: ${PORT:8080}
+
+spring:
+  application:
+    name: workflow-api-prod
+
+app:
+  firebase:
+    credentials-path: ${FIREBASE_CREDENTIALS_PATH}
+    project-id: ${FIREBASE_PROJECT_ID}
+  cors:
+    allowed-origins:
+      - ${FRONTEND_URL:https://your-production-domain.com}
+  security:
+    token-expiry-hours: 1
+
+logging:
+  level:
+    com.workflow: INFO
+    org.springframework.security: WARN
+    root: WARN
